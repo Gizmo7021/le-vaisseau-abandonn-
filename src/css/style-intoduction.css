@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap');
+body {
+    background-image: url(../../assets/img/vaisseau.jpg);
+    background-size: cover;
+    /* image générée par Gemini */
+}
+
+header {
+    background-color: rgba(255, 0, 0, 0.2);
+    text-align: center;
+    height: 8vw;
+    margin-right: 15vw;
+    margin-left: 15vw;
+    border-radius: 20px;
+     border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+}
+
+h1 {
+    font-family: "Rubik Glitch";
+    color:rgba(130, 235, 116, 0.4);
+    font-size: 2vw;
+    padding-top: 0.5vw;
+}
+
+p {
+    font-family: "Audiowide";
+    color: rgba(116, 228, 235, 0.6);
+}
+
+h2 {
+    background-color: rgba(130, 235, 116, 0.4);
+    position: relative;
+    top: 33vw;
+    margin-right: auto;
+    margin-left: auto;
+    padding-top: 0.5vw;
+    padding-bottom: 0.5vw;
+    width: 12vw;
+    border-radius: 10px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    text-align: center;
+}
+
+a {
+    font-family: "Audiowide";
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    text-align: center;
+    font-size: 1vw;
+}

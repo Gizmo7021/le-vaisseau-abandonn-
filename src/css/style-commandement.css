@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap");
+
+body {
+    background-image: url(../../assets/img/commandement.jpg);
+    background-size: cover;
+    /* image générée par Gemini */
+}
+
+header {
+    background-color: rgba(116, 228, 235, 0.5);
+    text-align: center;
+    height: 8vw;
+    margin-right: 15vw;
+    margin-left: 15vw;
+    border-radius: 20px;
+    border-color: rgba(255, 255, 255, 0.4);
+    border-width: 2px;
+    border-style: solid;
+}
+
+h1 {
+    font-family: "Rubik Glitch";
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 1.5vw;
+}
+
+p {
+    font-family: "Audiowide";
+    color: rgba(130, 235, 116, 0.7);
+    margin-top: 2vw;
+}
+
+main {
+    background-color: rgba(116, 228, 235, 0.8);
+    position: relative;
+    width: 27vw;
+    height: 20vw;
+    border-radius: 10px;
+    border-color: rgba(255, 255, 255, 0.4);
+    border-width: 2px;
+    border-style: solid;
+    top: 10vw;
+    right: -60vw;
+}
+
+h2 {
+    font-family: "Rubik Glitch";
+    color: rgba(0, 0, 0, 0.6);
+    text-align: center;
+    padding-top: 1vw;
+}
+
+h3 {
+    font-family: "Audiowide";
+    color: rgba(55, 144, 27, 0.8);
+    text-align: center;
+}
+
+.devinette {
+    padding-left: 1vw;
+    line-height: 2;
+    color: rgba(55, 144, 27, 0.8);
+}
+
+.indice {
+    padding-left: 1vw;
+    line-height: 2;
+    color: rgba(55, 144, 27, 0.8);
+    opacity: 0.01;
+}
+
+.indice:hover {
+    opacity: 1;
+}

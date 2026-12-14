@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap");
+body {
+    background-image: url(../../assets/img/trajectoire.jpg);
+    background-size: cover;
+    /* image générée par Gemini */
+}
+
+header {
+    background-color: rgba(137, 217, 113, 0.3);
+    text-align: center;
+    height: 8vw;
+    margin-right: 15vw;
+    margin-left: 15vw;
+    border-radius: 20px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+}
+
+h1 {
+    font-family: "Rubik Glitch";
+    color: rgba(113, 198, 217, 1);
+    font-size: 1.5vw;
+}
+
+.text {
+    font-family: "Audiowide";
+    font-size: 1vw;
+    color: rgba(98, 3, 3, 0.8);
+}
+
+.trajectoire {
+    background-color: rgba(113, 198, 217, 0.5);
+    position: relative;
+    z-index: 1;
+    width: 25vw;
+    height: 10vw;
+    text-align: center;
+    border-radius: 10px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    top: 10vw;
+    right: -58vw;;
+}
+
+h2 {
+    font-family: "Rubik Glitch";
+}
+
+.réponse {
+    color: rgba(69, 246, 15, 0.6);
+}
+
+.faux {
+    font-family: "Audiowide";
+}
+
+.vrai {
+    font-family: "Audiowide";
+}
+
+a {
+    text-decoration: none;
+    color: rgba(69, 246, 15, 0.6);
+}
+
+.indice {
+    color: rgba(255, 255, 255, 0.5);
+    background-color: rgba(98, 3, 3, 0.6);
+    position: relative;
+    z-index: 2;
+    width: 18vw;
+    height: 5vw;
+    text-align: center;
+    border-radius: 10px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    top: 6vw;
+    right: -20vw;
+}
+
+.indice_2 {
+    font-family: "Audiowide";
+    opacity: 0.01;
+}
+
+.indice_2:hover  {
+    opacity: 1;
+}

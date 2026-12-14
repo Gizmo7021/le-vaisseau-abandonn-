@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap');
+body {
+    background-image: url(../../assets/img/sas.jpg);
+    background-size: cover;
+    /* image générée par Gemini */
+}
+
+header {
+    background-color: rgba(116, 228, 235, 0.5);
+    text-align: center;
+    height: 8vw;
+    margin-right: 15vw;
+    margin-left: 15vw;
+    border-radius: 20px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    position: relative;
+    z-index: 0;
+}
+
+h1 {
+    font-family: "Rubik Glitch";
+    color: rgba(130, 235, 116, 0.4);
+    font-size: 1.3vw;
+}
+
+p {
+    font-family: "Audiowide";
+    color: rgba(130, 235, 116, 0.4);
+    font-size: 0.9vw;
+}
+
+dl {
+    font-family: "Audiowide";
+    color: rgb(255, 255, 255);
+}
+
+dd {
+    opacity: 0.01;
+}
+
+dd:hover {
+    color: white;
+    opacity: 1;
+}
+
+.rouge {
+    background-color: rgba(255, 0, 0, 0.5);
+    position: relative;
+    z-index: 3;
+    font-family: "Audiowide";
+    font-size: 10px;
+    color: white;
+    top: 35vw;
+    right: -10vw;
+    width: 6vw;
+    text-align: center;
+    border-radius: 5px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    opacity: 0.01;
+}
+
+.rouge:hover {
+    opacity: 1;
+}
+
+.bleu {
+    background-color: rgba(39, 52, 245, 0.8);
+    position: relative;
+    z-index: 4;
+    color: white;
+    font-family: "Audiowide";
+    font-size: 10px;
+    width: 6vw;
+    text-align: center;
+    border-radius: 5px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    top: 35vw;
+    right: -45vw;
+    opacity: 0.01;
+}
+
+.bleu:hover {
+    opacity: 1;
+}
+
+.jaune {
+    background-color: rgba(238, 244, 99, 0.6);
+    position: relative;
+    z-index: 5;
+    color: white;
+    font-family: "Audiowide";
+    font-size: 10px;
+    width: 6vw;
+    text-align: center;
+    border-radius: 5px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    top: 13vw;
+    right: -85vw;
+    opacity: 0.01;
+}
+
+.jaune:hover {
+    opacity: 1;
+}
+
+.vert {
+    color: white;
+    font-family: "Audiowide";
+    font-size: 10px;
+    background-color: rgba(130, 235, 116, 0.4);
+    border-radius: 5px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    opacity: 0.01;
+    position: relative;
+    z-index: 2;
+    top: 7vw;
+    right: -47vw;
+    width: 6vw;
+    text-align: center;
+}
+
+.vert:hover {
+    opacity: 1;
+}
+
+.réponses {
+    background-color: rgba(255, 0, 0, 0.2);
+    width: 15vw;
+    right: -20vw;
+    border-radius: 10px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    font-family: "Rubik Glitch";
+    color:  rgba(130, 235, 116, 0.6);
+    text-align: center;
+    padding-top: 1vw;
+}
+
+.faux {
+    font-family: "Audiowide";
+    margin-top: -2.5vw;
+    text-align: center;
+    padding-top: 4vw;
+}
+
+.vrai {
+    font-family: "Audiowide";
+    margin-top: 2vw;
+    text-align: center;
+    padding-bottom: 2vw;
+}
+
+a {
+    text-decoration: none;
+    color: rgba(116, 228, 235, 0.5);
+}

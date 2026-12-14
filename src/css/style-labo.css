@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap");
+body {
+  background-image: url(../../assets/img/aliens.jpg);
+  background-size: cover;
+  /* image générée par Gemini */
+}
+
+header {
+    background-color: rgba(245, 39, 39, 0.4);
+    text-align: center;
+    height: 8vw;
+    margin-right: 15vw;
+    margin-left: 15vw;
+    border-radius: 20px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+}
+
+h1 {
+    font-family: "Rubik Glitch";
+    color: rgba(113, 198, 217, 0.6);
+    font-size: 1.7vw;
+}
+
+p {
+    font-family: "Audiowide";
+    font-size: 1vw;
+}
+
+.text {
+    color: rgba(113, 198, 217, 0.6);
+}
+
+main {
+    background-color: rgba(36, 98, 27, 0.4);
+    position: relative;
+    z-index: 1;
+    width: 45vw;
+    height: 20vw;
+    text-align: center;
+    border-radius: 10px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    top: 8vw;
+    right: -27vw;
+}
+
+.password {
+    padding-top: 2vw;
+}
+
+.indice {
+    padding-top: 2vw;
+}
+
+h2 {
+    font-family: "Rubik Glitch";
+    color: rgba(236, 255, 233, 0.5);
+    font-size: 1.5vw;
+}
+
+.devinette {
+    color: rgba(236, 255, 233, 0.5);
+    font-family: "Audiowide";
+    font-size: 1vw;
+}
+
+.phrase {
+    color: rgba(236, 255, 233, 0.5);
+    font-family: "Audiowide";
+    font-size: 1vw;
+    opacity: 0.01;
+}
+
+.phrase:hover {
+    opacity: 1;
+}

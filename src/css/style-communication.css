@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap");
+body {
+    background-image: url(../../assets/img/communications.png);
+    background-size: cover;
+    /* image générée par Gemini */
+}
+
+header {
+    background-color: rgba(137, 217, 113, 0.3);
+    text-align: center;
+    height: 8vw;
+    margin-right: 15vw;
+    margin-left: 15vw;
+    border-radius: 20px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+}
+
+h1 {
+    font-family: "Rubik Glitch";
+    color: rgba(113, 198, 217, 1);
+    font-size: 1.5vw;
+}
+
+p {
+    font-family: "Audiowide";
+    font-size: 1vw;
+    color: rgba(113, 198, 217, 1);
+}
+
+main {
+    background-color: rgba(137, 217, 113, 0.3);
+    position: relative;
+    z-index: 1;
+    width: 25vw;
+    height: 15vw;
+    text-align: center;
+    border-radius: 10px;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-width: 2px;
+    border-style: solid;
+    top: 5vw;
+    right: -70vw;
+}
+
+h2 {
+    font-family: "Audiowide";
+    color: rgba(113, 198, 217, 1);
+}
